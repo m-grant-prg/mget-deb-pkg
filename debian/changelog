@@ -1,3 +1,9 @@
+mget (1.4.1+ubuntu26.04u1) resolute; urgency=medium
+
+  * Create resolute
+
+ -- Mark Grant <m.grant.prg@gmail.com>  Fri, 17 Apr 2026 09:37:40 +0100
+
 mget (1.4.1+ubuntu24.04u1) noble; urgency=medium
 
   * New upstream release
